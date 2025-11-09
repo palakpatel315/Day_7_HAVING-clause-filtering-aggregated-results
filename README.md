@@ -35,7 +35,7 @@ HAVING sum(patients_refused)>100 AND round(avg(patient_satisfaction),2)<80 ;
 
 ## 📸 **SQL Queries**
 
-![Check_SQL Query File]()
+![Check_SQL Query File](https://github.com/palakpatel315/Day_7_HAVING-clause-filtering-aggregated-results/tree/main/Day_7_SQL_Queries)
 
 ---
 Thank you [Indian Data Club](https://www.linkedin.com/company/indian-data-club/posts/?feedView=all) for starting this challenge and [DPDzero](https://www.linkedin.com/company/dpdzero/) the title sponsor of this challenge
